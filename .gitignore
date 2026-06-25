@@ -1,0 +1,16 @@
+.env
+
+# Private or large data
+data/raw/
+data/private/
+cache/
+
+# R and R package artifacts
+.Rhistory
+.RData
+.Rproj.user/
+*.Rcheck/
+check-results/
+
+# OS/editor noise
+.DS_Store

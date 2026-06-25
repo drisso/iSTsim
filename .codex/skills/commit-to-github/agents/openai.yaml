@@ -1,0 +1,4 @@
+interface:
+  display_name: "Commit to GitHub"
+  short_description: "Commit with Davide author and AI disclosure"
+  default_prompt: "Use $commit-to-github to commit the current changes with Davide as author and an explicit AI-agent disclosure."

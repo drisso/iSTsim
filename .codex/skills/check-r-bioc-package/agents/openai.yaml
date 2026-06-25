@@ -1,0 +1,4 @@
+interface:
+  display_name: "Check R/Bioc Package"
+  short_description: "Run R CMD check and BiocCheck"
+  default_prompt: "Use $check-r-bioc-package to run package checks and summarize blocking R CMD check or BiocCheck issues."
